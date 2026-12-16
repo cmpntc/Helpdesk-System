@@ -39,9 +39,9 @@ The user enters a username and password. The system checks the entered credentia
 
 **Screenshot — Login Screen**
 
-> **[INSERT SCREENSHOT HERE: Login Screen]**
+><img width="396" height="314" alt="Screenshot 2026-12-16 223009" src="https://github.com/user-attachments/assets/2604fd3f-9788-41e2-b0ba-7c0fde357361" />
 
-*Replace this placeholder with a screenshot showing the login form. Do not include or reveal the actual password.*
+
 
 ### 4.2 Create a Ticket
 
@@ -49,9 +49,9 @@ The user enters a ticket title and selects **Create Ticket**. The submitted tick
 
 **Screenshot — Ticket Creation**
 
-> **[INSERT SCREENSHOT HERE: Ticket Creation]**
+> <img width="624" height="485" alt="Screenshot 2026-12-16 233207" src="https://github.com/user-attachments/assets/8a99cd02-f9bb-4fe1-8470-2edc979a0217" />
 
-*Replace this placeholder with a screenshot showing the ticket title entered before or after selecting Create Ticket. Use fictional test information.*
+
 
 ### 4.3 View and Refresh Ticket Records
 
@@ -59,9 +59,9 @@ The user can view the saved tickets in the Ticket Records area and select **Refr
 
 **Screenshot — Ticket Records**
 
-> **[INSERT SCREENSHOT HERE: Ticket Records]**
+> <img width="626" height="480" alt="Screenshot 2026-12-16 233303" src="https://github.com/user-attachments/assets/25442e2f-7294-4e25-bf73-912389c298ce" />
 
-*Replace this placeholder with a screenshot showing the created ticket in the records list.*
+
 
 ### 4.4 Export CSV
 
@@ -69,19 +69,13 @@ The user selects **Export CSV** to create a report of the saved ticket records. 
 
 **Screenshot — CSV Export**
 
-> **[INSERT SCREENSHOT HERE: CSV Export or Opened CSV Report]**
+<img width="629" height="482" alt="Screenshot 2026-12-16 233335" src="https://github.com/user-attachments/assets/4c4edeff-075a-406e-aca6-fc6c5ff215ac" />
 
-*Replace this placeholder with a screenshot showing the export result or the opened CSV report. Hide any private information.*
 
 ### 4.5 Log Out
 
 Selecting **Log Out** closes the entire application. This behavior was tested and confirmed as the intended behavior for this project.
 
-**Screenshot — Dashboard and Log Out Button (Optional)**
-
-> **[INSERT SCREENSHOT HERE: Dashboard with Log Out Button]**
-
-*This screenshot is optional if the dashboard screenshot already shows the Log Out button.*
 
 ## 5. Data Storage
 
