@@ -49,7 +49,7 @@ The Windows Forms project is located in:
 5. View the submitted ticket under **Ticket Records**.
 6. Use **Refresh Ticket** to reload the records.
 7. Select **Export CSV** to create a report.
-8. Select **Log Out** to leave the application. The current application behavior closes the app.
+8. Select **Log Out** to leave the application. The Log Out button closes the entire application, as intended.
 
 ## Data storage
 
@@ -69,6 +69,5 @@ The project was built successfully using the .NET 8 SDK. Manual checks performed
 
 ## Limitations and items to review
 
-- Confirm whether **Log Out** is intended to close the application or return to the login screen.
 - The application currently allows more than one ticket with the same title. Confirm whether duplicate titles should be allowed.
 - Add any additional setup details if the project configuration changes.
