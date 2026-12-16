@@ -141,11 +141,6 @@ One additional tester was invited to try the Helpdesk System using fictional tes
 
 **UAT Conclusion:** Based on the feedback received, the tester was able to understand the system's basic purpose and found it easy to use. Since only one additional tester provided feedback, more user testing would be needed to assess usability across a wider group.
 
-**Screenshot — UAT Evidence (Optional)**
-
-> **[INSERT SCREENSHOT HERE: UAT Testing or Feedback Evidence]**
-
-*Add a screenshot only if you have genuine testing evidence and it does not reveal the tester's private information. Do not create or claim evidence that was not collected.*
 
 ## 9. Issues and Limitations to Review
 
