@@ -37,21 +37,51 @@ A successful build should complete without errors. The application should then o
 
 The user enters a username and password. The system checks the entered credentials. During testing, valid credentials opened the dashboard. Incorrect credentials displayed **“Invalid user or password”**, while empty username or password fields displayed **“Please enter username and password”**.
 
+**Screenshot — Login Screen**
+
+> **[INSERT SCREENSHOT HERE: Login Screen]**
+
+*Replace this placeholder with a screenshot showing the login form. Do not include or reveal the actual password.*
+
 ### 4.2 Create a Ticket
 
 The user enters a ticket title and selects **Create Ticket**. The submitted ticket is saved and appears in Ticket Records. A fictional ticket title was used during testing.
+
+**Screenshot — Ticket Creation**
+
+> **[INSERT SCREENSHOT HERE: Ticket Creation]**
+
+*Replace this placeholder with a screenshot showing the ticket title entered before or after selecting Create Ticket. Use fictional test information.*
 
 ### 4.3 View and Refresh Ticket Records
 
 The user can view the saved tickets in the Ticket Records area and select **Refresh Ticket** to refresh the displayed records.
 
+**Screenshot — Ticket Records**
+
+> **[INSERT SCREENSHOT HERE: Ticket Records]**
+
+*Replace this placeholder with a screenshot showing the created ticket in the records list.*
+
 ### 4.4 Export CSV
 
-The user selects **Export CSV** to create a report of the saved ticket records. The report is named `HelpdeskReport.csv`.
+The user selects **Export CSV** to create a report of the saved ticket records. The exported report can be opened to check that the ticket information was included.
+
+**Screenshot — CSV Export**
+
+> **[INSERT SCREENSHOT HERE: CSV Export or Opened CSV Report]**
+
+*Replace this placeholder with a screenshot showing the export result or the opened CSV report. Hide any private information.*
 
 ### 4.5 Log Out
 
-During the manual test, selecting **Log Out** closed the application. Confirm with the project requirements whether this is the intended behavior or whether the user should return to the login screen.
+Selecting **Log Out** closes the entire application. This behavior was tested and confirmed as the intended behavior for this project.
+
+**Screenshot — Dashboard and Log Out Button (Optional)**
+
+> **[INSERT SCREENSHOT HERE: Dashboard with Log Out Button]**
+
+*This screenshot is optional if the dashboard screenshot already shows the Log Out button.*
 
 ## 5. Data Storage
 
@@ -85,7 +115,7 @@ The following manual checks were reported during testing. The test ticket used f
 | 5 | Create a ticket | Ticket appears in Ticket Records | Ticket appeared immediately | PASS |
 | 6 | Refresh ticket records | Saved ticket remains visible | Ticket remained visible | PASS |
 | 7 | Export CSV | CSV report is created | CSV opened and included the ticket title | PASS |
-| 8 | Log out | Behavior follows the intended logout requirement | Application closed | REVIEW |
+| 8 | Log out | Application closes | Application closed as intended | PASS |
 | 9 | Create another ticket with the same title | Behavior follows the duplicate-ticket requirement | A second ticket with the same title was created | REVIEW |
 | 10 | Reopen the application and check records | Previously saved ticket remains available | Previously saved ticket remained | PASS |
 
@@ -98,19 +128,23 @@ One additional tester was asked to try the application. The feedback reported wa
 | UAT item | Finding |
 |---|---|
 | Tester | One additional tester; name not recorded |
-| Test data | Use fictional test data |
+| Test data | Fictional test data |
 | Feedback | The system was easy to use and understand |
 | Overall observation | The basic workflow was understandable to the tester |
 
 No personal information about the tester is included in this report.
 
+**Screenshot — UAT Evidence (Optional)**
+
+> **[INSERT SCREENSHOT HERE: UAT Testing or Feedback Evidence]**
+
+*Add this only if you have a screenshot that does not reveal the tester's private information.*
+
 ## 9. Issues and Limitations to Review
 
-1. **Logout behavior:** The application closes after Log Out. Confirm whether it should instead return to the login screen.
-2. **Duplicate ticket titles:** The system currently permits multiple tickets with the same title. Confirm whether duplicates should be allowed.
-3. **Local file storage:** Ticket records are stored on the local computer rather than in a shared database server. This limits shared access across different computers unless additional storage or synchronization is implemented.
-4. **Screenshot evidence:** Insert screenshots of the login screen, dashboard, ticket creation, ticket records, and CSV export in the appropriate sections before final submission.
-5. **UAT coverage:** The feedback recorded here is from one additional tester. More testers can provide broader usability feedback if time permits.
+1. **Duplicate ticket titles:** The system currently permits multiple tickets with the same title. Confirm whether duplicates should be allowed.
+2. **Local file storage:** Ticket records are stored on the local computer rather than in a shared database server. This limits shared access across different computers unless additional storage or synchronization is implemented.
+3. **UAT coverage:** The feedback recorded here is from one additional tester. More testers can provide broader usability feedback if time permits.
 
 ## 10. Maintenance Notes
 
@@ -122,4 +156,4 @@ No personal information about the tester is included in this report.
 
 ## 11. Final Readiness
 
-The project has been built and the main login, ticket creation, ticket viewing, refresh, persistence, and CSV export workflows have been manually tested. Before final submission, add the screenshots, confirm the expected logout behavior and duplicate-title behavior, and review the final documentation for completeness.
+The project has been built and the main login, ticket creation, ticket viewing, refresh, persistence, CSV export, and logout workflows have been manually tested. Before final submission, replace each screenshot placeholder with the matching screenshot and review the duplicate-title behavior with the project requirements.
