@@ -117,22 +117,35 @@ The following manual checks were reported during testing. The test ticket used f
 
 ## 8. User Acceptance Testing (UAT)
 
-One additional tester was asked to try the application. The feedback reported was that the system was easy to use and understand. This is a brief usability observation, not a large-scale user evaluation.
+### 8.1 UAT Summary
 
-| UAT item | Finding |
+One additional tester was invited to try the Helpdesk System using fictional test information. The tester's name was not recorded. The feedback was that the system was easy to use and understand. This was a small usability check and does not represent a large-scale evaluation.
+
+### 8.2 UAT Feedback Table
+
+| UAT Area | Tester Feedback / Observation | Result |
+|---|---|---|
+| Ease of use | The tester said the system was easy to use. | Positive |
+| Understandability | The tester said the system was easy to understand. | Positive |
+| Overall impression | The feedback suggests that the basic interface and workflow were understandable to the tester. | Positive |
+ 
+### 8.3 UAT Details
+
+| Item | Details |
 |---|---|
-| Tester | One additional tester; name not recorded |
-| Test data | Fictional test data |
-| Feedback | The system was easy to use and understand |
-| Overall observation | The basic workflow was understandable to the tester |
+| Number of additional testers | 1 |
+| Tester identification | Anonymous; name not recorded |
+| Test information | Fictional test information |
+| Feedback collection | Informal user feedback after trying the system |
+| Overall finding | The tester found the system easy to use and understand |
 
-No personal information about the tester is included in this report.
+**UAT Conclusion:** Based on the feedback received, the tester was able to understand the system's basic purpose and found it easy to use. Since only one additional tester provided feedback, more user testing would be needed to assess usability across a wider group.
 
 **Screenshot — UAT Evidence (Optional)**
 
 > **[INSERT SCREENSHOT HERE: UAT Testing or Feedback Evidence]**
 
-*Add this only if you have a screenshot that does not reveal the tester's private information.*
+*Add a screenshot only if you have genuine testing evidence and it does not reveal the tester's private information. Do not create or claim evidence that was not collected.*
 
 ## 9. Issues and Limitations to Review
 
