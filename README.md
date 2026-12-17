@@ -266,9 +266,10 @@ Program.cs
 HelpdeskSystem.csproj
 Helpdesk_Setup.sql
 Git is used to record project changes, while GitHub stores the source code online.
-[INSERT SCREENSHOT HERE – GitHub repository]
-[INSERT SCREENSHOT HERE – HelpdeskSystem folder showing six files]
-[INSERT SCREENSHOT HERE – Git commit history]
+GitHub repository
+
+HelpdeskSystem folder 
+
 7. SYSTEM DESIGN DECISIONS
 7.1 Desktop Application vs. Web Application
 A desktop application was selected because Windows Forms is suitable for developing an application that runs on a Windows computer.
@@ -276,5 +277,9 @@ A web application would allow users to access the system through different devic
 7.2 Local Database vs. Network Database
 The project uses SQL Server LocalDB because it is suitable for local development and testing.
 A network database would be more suitable if multiple users needed to access shared ticket records.
+CONCLUSION
+The Helpdesk System demonstrates CRUD operations, database integration, and object-oriented programming using C# Windows Forms and SQL Server LocalDB.
+This activity helped me understand class responsibilities, encapsulation, input validation, database operations, testing, and GitHub version control.
+
 
 
