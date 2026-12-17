@@ -177,17 +177,7 @@ public sealed class MainForm : Form
 
         try
         {
-            using SqlConnection connection = TicketRepository.OpenConnection();
-            using SqlCommand command = new(
-                "INSERT INTO dbo.Tickets (Username, TicketTitle, Status) VALUES (@Username, @TicketTitle, @Status);",
-                connection
-            );
-            command.Parameters.Add("@Username", SqlDbType.NVarChar, 50).Value = currentUser;
-            command.Parameters.Add("@TicketTitle", SqlDbType.NVarChar, 150).Value = title;
-            command.Parameters.Add("@Status", SqlDbType.NVarChar, 20).Value = status;
-            int affected = command.ExecuteNonQuery();
-
-            if (affected == 1)
+            if (TicketRepository.Add(currentUser, title, status) == 1)
             {
                 global::Logger.Write("Ticket created by " + currentUser + ": " + title);
                 ClearFields();
@@ -218,17 +208,7 @@ public sealed class MainForm : Form
 
         try
         {
-            using SqlConnection connection = TicketRepository.OpenConnection();
-            using SqlCommand command = new(
-                "UPDATE dbo.Tickets SET TicketTitle = @TicketTitle, Status = @Status WHERE TicketId = @TicketId;",
-                connection
-            );
-            command.Parameters.Add("@TicketTitle", SqlDbType.NVarChar, 150).Value = title;
-            command.Parameters.Add("@Status", SqlDbType.NVarChar, 20).Value = status;
-            command.Parameters.Add("@TicketId", SqlDbType.Int).Value = selectedTicketId.Value;
-            int affected = command.ExecuteNonQuery();
-
-            if (affected == 1)
+            if (TicketRepository.Update(selectedTicketId.Value, title, status) == 1)
             {
                 global::Logger.Write("Ticket updated: ID " + selectedTicketId.Value);
                 ClearFields();
@@ -264,15 +244,7 @@ public sealed class MainForm : Form
 
         try
         {
-            using SqlConnection connection = TicketRepository.OpenConnection();
-            using SqlCommand command = new(
-                "DELETE FROM dbo.Tickets WHERE TicketId = @TicketId;",
-                connection
-            );
-            command.Parameters.Add("@TicketId", SqlDbType.Int).Value = selectedTicketId.Value;
-            int affected = command.ExecuteNonQuery();
-
-            if (affected == 1)
+            if (TicketRepository.Delete(selectedTicketId.Value) == 1)
             {
                 global::Logger.Write("Ticket deleted: ID " + selectedTicketId.Value);
                 ClearFields();
@@ -379,7 +351,7 @@ public sealed class MainForm : Form
     private static void ShowDatabaseError()
     {
         MessageBox.Show(
-            "The database could not complete the request. Check that SQL Server LocalDB is installed and that Week4_Setup.sql was executed.",
+            "The database could not complete the request. Check that SQL Server LocalDB is installed and that Helpdesk_Setup.sql was executed.",
             "Database error", MessageBoxButtons.OK, MessageBoxIcon.Error
         );
     }
@@ -395,6 +367,43 @@ public static class TicketRepository
         SqlConnection connection = new(ConnectionString);
         connection.Open();
         return connection;
+    }
+
+    public static int Add(string username, string title, string status)
+    {
+        using SqlConnection connection = OpenConnection();
+        using SqlCommand command = new(
+            "INSERT INTO dbo.Tickets (Username, TicketTitle, Status) VALUES (@Username, @TicketTitle, @Status);",
+            connection
+        );
+        command.Parameters.Add("@Username", SqlDbType.NVarChar, 50).Value = username;
+        command.Parameters.Add("@TicketTitle", SqlDbType.NVarChar, 150).Value = title;
+        command.Parameters.Add("@Status", SqlDbType.NVarChar, 20).Value = status;
+        return command.ExecuteNonQuery();
+    }
+
+    public static int Update(int ticketId, string title, string status)
+    {
+        using SqlConnection connection = OpenConnection();
+        using SqlCommand command = new(
+            "UPDATE dbo.Tickets SET TicketTitle = @TicketTitle, Status = @Status WHERE TicketId = @TicketId;",
+            connection
+        );
+        command.Parameters.Add("@TicketTitle", SqlDbType.NVarChar, 150).Value = title;
+        command.Parameters.Add("@Status", SqlDbType.NVarChar, 20).Value = status;
+        command.Parameters.Add("@TicketId", SqlDbType.Int).Value = ticketId;
+        return command.ExecuteNonQuery();
+    }
+
+    public static int Delete(int ticketId)
+    {
+        using SqlConnection connection = OpenConnection();
+        using SqlCommand command = new(
+            "DELETE FROM dbo.Tickets WHERE TicketId = @TicketId;",
+            connection
+        );
+        command.Parameters.Add("@TicketId", SqlDbType.Int).Value = ticketId;
+        return command.ExecuteNonQuery();
     }
 
     public static DataTable GetAll()
