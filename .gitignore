@@ -4,3 +4,33 @@ data/
 .vs/
 *.user
 *.suo
+
+# Build files
+**/bin/
+**/obj/
+
+# Private certificates
+**/*.pfx
+**/*.p12
+
+# Visual Studio files
+.vs/
+*.user
+
+# Local data
+data/
+
+# Build files
+**/bin/
+**/obj/
+
+# Private certificates
+**/*.pfx
+**/*.p12
+
+# Visual Studio files
+.vs/
+*.user
+
+# Local data
+data/
